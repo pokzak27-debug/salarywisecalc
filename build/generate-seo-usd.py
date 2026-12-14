@@ -6,6 +6,7 @@ Uses template structure. Does NOT overwrite existing pages.
 
 import json
 from pathlib import Path
+from federal_tax import annual_after_federal_tax as estimate_net
 
 BUILD_DIR = Path(__file__).parent
 PROJECT_ROOT = BUILD_DIR.parent
@@ -23,19 +24,6 @@ def monthly_from_yearly(yearly):
 
 def biweekly_from_yearly(yearly):
     return yearly / 26
-
-def get_tax_rate(annual):
-    if annual <= 11000: return 0.10
-    if annual <= 44725: return 0.12
-    if annual <= 95375: return 0.22
-    if annual <= 182100: return 0.24
-    if annual <= 231250: return 0.32
-    if annual <= 578125: return 0.35
-    return 0.37
-
-def estimate_net(gross):
-    rate = get_tax_rate(gross)
-    return int(gross * (1 - rate))
 
 def fmt(n):
     return f"${n:,.0f}"
@@ -119,7 +107,7 @@ COMMON_HEAD = '''<!DOCTYPE html>
       {{CONTENT}}
       {{FAQ}}
       {{RELATED}}
-      <p class="disclaimer">This calculator provides an estimate only and is not tax or financial advice. Last updated: March 2025.</p>
+      <p class="disclaimer">This calculator provides an estimate only and is not tax or financial advice. Federal estimate for 2026, single filer with the standard deduction. State and local tax and payroll deductions are excluded.</p>
     </section>
     <div class="ad-slot ad-slot-end">
       <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
@@ -224,8 +212,8 @@ def build_hourly_yearly(rate):
       <div class="results-section">
         <h3>Results</h3>
         <div class="result-item highlight"><span class="label">Annual salary (gross)</span><span class="value" data-output="gross-yearly">{fmt(y)}</span></div>
-        <div class="result-item"><span class="label">Est. tax (approx.)</span><span class="value" data-output="tax-estimate">$0</span></div>
-        <div class="result-item"><span class="label">Net annual (approx.)</span><span class="value" data-output="net-yearly">$0</span></div>
+        <div class="result-item"><span class="label">Federal income tax (estimate)</span><span class="value" data-output="tax-estimate">$0</span></div>
+        <div class="result-item"><span class="label">Annual pay after federal income tax</span><span class="value" data-output="net-yearly">$0</span></div>
       </div>
       <div class="related-calculations"><h3>Related Calculations</h3><ul>{related}</ul></div>
     </div>'''
@@ -314,8 +302,8 @@ def build_salary_after_tax(amount):
       <div class="results-section">
         <h3>Results</h3>
         <div class="result-item"><span class="label">Gross annual</span><span class="value" data-output="gross-yearly">${amount:,}</span></div>
-        <div class="result-item"><span class="label">Est. tax (approx.)</span><span class="value" data-output="tax-estimate">$0</span></div>
-        <div class="result-item highlight"><span class="label">Net annual (approx.)</span><span class="value" data-output="net-yearly">$0</span></div>
+        <div class="result-item"><span class="label">Federal income tax (estimate)</span><span class="value" data-output="tax-estimate">$0</span></div>
+        <div class="result-item highlight"><span class="label">Annual pay after federal income tax</span><span class="value" data-output="net-yearly">$0</span></div>
       </div>
       <div class="related-calculations"><h3>Related Calculations</h3><ul>{related}</ul></div>
     </div>'''
@@ -398,8 +386,8 @@ def build_monthly_pay(rate):
         <h3>Results</h3>
         <div class="result-item"><span class="label">Annual salary (gross)</span><span class="value" data-output="gross-yearly">{fmt(y)}</span></div>
         <div class="result-item highlight"><span class="label">Monthly (gross)</span><span class="value">${m:,.0f}</span></div>
-        <div class="result-item"><span class="label">Est. tax (approx.)</span><span class="value" data-output="tax-estimate">$0</span></div>
-        <div class="result-item"><span class="label">Net annual (approx.)</span><span class="value" data-output="net-yearly">$0</span></div>
+        <div class="result-item"><span class="label">Federal income tax (estimate)</span><span class="value" data-output="tax-estimate">$0</span></div>
+        <div class="result-item"><span class="label">Annual pay after federal income tax</span><span class="value" data-output="net-yearly">$0</span></div>
       </div>
       <div class="related-calculations"><h3>Related Calculations</h3><ul>{related}</ul></div>
     </div>'''
@@ -481,8 +469,8 @@ def build_biweekly_pay(rate):
         <h3>Results</h3>
         <div class="result-item"><span class="label">Annual salary (gross)</span><span class="value" data-output="gross-yearly">{fmt(y)}</span></div>
         <div class="result-item highlight"><span class="label">Biweekly (gross)</span><span class="value">${bi:,.0f}</span></div>
-        <div class="result-item"><span class="label">Est. tax (approx.)</span><span class="value" data-output="tax-estimate">$0</span></div>
-        <div class="result-item"><span class="label">Net annual (approx.)</span><span class="value" data-output="net-yearly">$0</span></div>
+        <div class="result-item"><span class="label">Federal income tax (estimate)</span><span class="value" data-output="tax-estimate">$0</span></div>
+        <div class="result-item"><span class="label">Annual pay after federal income tax</span><span class="value" data-output="net-yearly">$0</span></div>
       </div>
       <div class="related-calculations"><h3>Related Calculations</h3><ul>{related}</ul></div>
     </div>'''

@@ -154,7 +154,7 @@ def build_hourly_after_tax_country(specs, rate, unit, country_key):
           <span class="value" data-output="tax-estimate">—</span>
         </div>
         <div class="result-item highlight">
-          <span class="label">Net annual (approx.)</span>
+          <span class="label">Annual pay after federal income tax</span>
           <span class="value" data-output="net-yearly">—</span>
         </div>
       </div>
@@ -214,7 +214,7 @@ def build_hourly_after_tax_country(specs, rate, unit, country_key):
         </ul>
       </div>'''
 
-    disclaimer = f'''      <p class="disclaimer">This calculator provides an estimate only and is not tax or financial advice. {name} tax rates change. Consult {country['taxAuthority']} or a tax adviser. Last updated: March 2025.</p>'''
+    disclaimer = f'''      <p class="disclaimer">This calculator provides an estimate only and is not tax or financial advice. {name} tax rates change. Consult {country['taxAuthority']} or a tax adviser. Federal estimate for 2026, single filer with the standard deduction. State and local tax and payroll deductions are excluded.</p>'''
 
     vars_dict = {
         "META_DESCRIPTION": f"{rate_display} per hour after tax in {name}: ~{fmt_num(net_yearly, symbol)} take-home (full-time). {' '.join(country['deductions'])}. See annual, monthly. Calculator + breakdown.",

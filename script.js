@@ -15,26 +15,26 @@
     [12400, .10], [50400, .12], [105700, .22], [201775, .24],
     [256225, .32], [640600, .35], [Infinity, .37]
   ];
-  function formatCurrency(num, symbol) {
+  function formatCurrency(num, symbol, decimals = 0) {
     if (symbol) {
       if (num === null || num === undefined || isNaN(num)) return '—';
-      const formatted = new Intl.NumberFormat('en', { maximumFractionDigits: 0, minimumFractionDigits: 0 }).format(Math.round(num));
+      const formatted = new Intl.NumberFormat('en', { maximumFractionDigits: decimals, minimumFractionDigits: decimals }).format(num);
       return symbol + formatted;
     }
     return new Intl.NumberFormat('en-US', {
       style: 'currency',
       currency: 'USD',
-      maximumFractionDigits: 0
+      maximumFractionDigits: decimals,
+      minimumFractionDigits: decimals
     }).format(num);
   }
 
-  function calculateHourlyFromYearly(yearly) {
-    const hoursPerYear = HOURS_PER_WEEK * WEEKS_PER_YEAR;
+  function calculateHourlyFromYearly(yearly, hoursPerYear) {
     return yearly / hoursPerYear;
   }
 
-  function calculateYearlyFromHourly(hourly) {
-    return hourly * HOURS_PER_WEEK * WEEKS_PER_YEAR;
+  function calculateYearlyFromHourly(hourly, hoursPerYear) {
+    return hourly * hoursPerYear;
   }
 
   function estimateTax(grossAnnual) {
@@ -56,6 +56,8 @@
     const currencySymbol = container.dataset.currencySymbol || null;
     const hourlyInput = container.querySelector('[data-input="hourly"]');
     const yearlyInput = container.querySelector('[data-input="yearly"]');
+    const weeklyHours = container.querySelector('[data-input="weekly-hours"]');
+    const weeksWorked = container.querySelector('[data-input="weeks-worked"]');
 
     const outGrossYearly = container.querySelector('[data-output="gross-yearly"]');
     const outGrossHourly = container.querySelector('[data-output="gross-hourly"]');
@@ -69,21 +71,28 @@
       resultsRegion.setAttribute('aria-atomic', 'true');
     }
 
-    let isUpdating = false;
+    let lastSource = hourlyInput?.value ? 'hourly' : 'yearly';
 
-    function update(source) {
-      if (isUpdating) return;
-      isUpdating = true;
+    function update(source = lastSource) {
+      lastSource = source;
+      const hours = weeklyHours ? Number(weeklyHours.value) : HOURS_PER_WEEK;
+      const weeks = weeksWorked ? Number(weeksWorked.value) : WEEKS_PER_YEAR;
+      const hoursPerYear = hours > 0 && hours <= 168 && weeks > 0 && weeks <= 52 ? hours * weeks : 0;
+      if (!hoursPerYear) {
+        [outGrossYearly, outGrossHourly, outMonthlyGross, outTax, outNet].filter(Boolean)
+          .forEach(output => { output.textContent = '—'; });
+        return;
+      }
 
       let hourly = Math.max(0, Number(hourlyInput?.value) || 0);
       let yearly = Math.max(0, Number(yearlyInput?.value) || 0);
       if (!Number.isFinite(hourly)) hourly = 0;
       if (!Number.isFinite(yearly)) yearly = 0;
-      if (type === 'hourly-to-salary' || (type === 'main' && (source === 'hourly' || (!source && hourly > 0)))) {
-        yearly = calculateYearlyFromHourly(hourly);
+      if (type === 'hourly-to-salary' || (type === 'main' && source === 'hourly')) {
+        yearly = calculateYearlyFromHourly(hourly, hoursPerYear);
         if (yearlyInput) yearlyInput.value = hourly ? Math.round(yearly) : '';
       } else {
-        hourly = calculateHourlyFromYearly(yearly);
+        hourly = calculateHourlyFromYearly(yearly, hoursPerYear);
         if (hourlyInput) hourlyInput.value = yearly ? hourly.toFixed(2) : '';
       }
       const grossAnnual = Number.isFinite(yearly) ? yearly : 0;
@@ -94,12 +103,11 @@
       const fmt = (n) => formatCurrency(n, currencySymbol);
 
       if (outGrossYearly) outGrossYearly.textContent = fmt(grossAnnual);
-      if (outGrossHourly) outGrossHourly.textContent = fmt(hourly);
+      if (outGrossHourly) outGrossHourly.textContent = formatCurrency(hourly, currencySymbol, 2);
       if (outMonthlyGross) outMonthlyGross.textContent = fmt(grossAnnual / 12);
       if (outTax) outTax.textContent = fmt(taxAmount);
       if (outNet) outNet.textContent = fmt(netAnnual);
 
-      isUpdating = false;
     }
 
     if (hourlyInput) {
@@ -115,8 +123,15 @@
       yearlyInput.addEventListener('input', () => update('yearly'));
     }
 
+    weeklyHours?.addEventListener('input', () => update());
+    weeksWorked?.addEventListener('input', () => update());
     update();
   }
 
-  document.querySelectorAll('[data-calculator]').forEach(initCalculator);
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { estimateTax };
+  }
+  if (typeof document !== 'undefined') {
+    document.querySelectorAll('[data-calculator]').forEach(initCalculator);
+  }
 })();
