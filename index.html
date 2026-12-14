@@ -74,17 +74,7 @@
   }
   </script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {"@type": "Question", "name": "How do I convert hourly to yearly salary?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply your hourly rate by 2,080 (40 hours × 52 weeks). Example: $30/hr × 2,080 = $62,400 per year."}},
-      {"@type": "Question", "name": "How do I convert yearly salary to hourly?", "acceptedAnswer": {"@type": "Answer", "text": "Divide your annual salary by 2,080. Example: $60,000 ÷ 2,080 ≈ $28.85 per hour."}},
-      {"@type": "Question", "name": "Is the tax estimate accurate?", "acceptedAnswer": {"@type": "Answer", "text": "It's a rough federal estimate. State tax, deductions, and credits will change your real take-home. Consult a tax pro for precise numbers."}},
-      {"@type": "Question", "name": "What if I work part-time or overtime?", "acceptedAnswer": {"@type": "Answer", "text": "Adjust the hours. For 30 hrs/week, multiply hourly by 1,560. For overtime, add 1.5× your rate for hours over 40."}},
-      {"@type": "Question", "name": "Does this work for contract or freelance pay?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Enter your billable hourly rate to see equivalent annual income. Remember to account for taxes and expenses as self-employed."}}
-    ]
-  }
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I convert hourly to yearly salary?","acceptedAnswer":{"@type":"Answer","text":"Multiply your hourly rate by 2,080 (40 hours × 52 weeks). Example: $30/hr × 2,080 = $62,400 per year."}},{"@type":"Question","name":"How do I convert yearly salary to hourly?","acceptedAnswer":{"@type":"Answer","text":"Divide your annual salary by 2,080. Example: $60,000 ÷ 2,080 ≈ $28.85 per hour."}},{"@type":"Question","name":"Is the tax estimate accurate?","acceptedAnswer":{"@type":"Answer","text":"It's a rough federal estimate. State tax, deductions, and credits will change your real take-home. Consult a tax pro for precise numbers."}},{"@type":"Question","name":"What if I work part-time or overtime?","acceptedAnswer":{"@type":"Answer","text":"Adjust the hours. For 30 hrs/week, multiply hourly by 1,560. For overtime, add 1.5× your rate for hours over 40."}},{"@type":"Question","name":"Does this work for contract or freelance pay?","acceptedAnswer":{"@type":"Answer","text":"Yes. Enter your billable hourly rate to see equivalent annual income. Remember to account for taxes and expenses as self-employed."}}]}
   </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7502486843743422" crossorigin="anonymous"></script>
 </head>
@@ -108,7 +98,7 @@
   <main>
     <div class="hero-calculator" data-calculator="main">
       <h1>Salary Calculator</h1>
-      <p class="hero-subtitle">Convert hourly wage to yearly salary and back. Tax estimate included.</p>
+      <p class="hero-subtitle">Convert hourly wage to yearly salary and back.</p>
     <div class="ad-slot ad-slot-below-h1">
       <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
@@ -128,6 +118,7 @@
       <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
     </div>
+      <p class="hero-subtitle">2026 U.S. federal income tax only (single filer, standard deduction). Excludes state and local tax, Social Security, Medicare and other payroll deductions.</p>
       <div class="results-box">
         <div class="result-item">
           <span class="label">Gross annual</span>
@@ -138,11 +129,11 @@
           <span class="value" data-output="gross-hourly">$0</span>
         </div>
         <div class="result-item">
-          <span class="label">Est. tax (approx.)</span>
+          <span class="label">Est. federal income tax</span>
           <span class="value" data-output="tax-estimate">$0</span>
         </div>
         <div class="result-item highlight">
-          <span class="label">Net annual (approx.)</span>
+          <span class="label">After federal income tax</span>
           <span class="value" data-output="net-yearly">$0</span>
         </div>
       </div>
@@ -215,7 +206,7 @@
       <p>Converting between hourly and annual pay is simple math. A full-time worker typically works 40 hours per week for 52 weeks a year—that's 2,080 hours. To get your yearly salary from an hourly rate, multiply: hourly rate × 2,080. To go the other way, divide your annual salary by 2,080. Our calculator does both instantly and adds a rough federal tax estimate so you see your take-home pay.</p>
 
       <h3>Example With Real Numbers</h3>
-      <p>If you earn $25 per hour and work 40 hours a week, your gross annual salary is $52,000 ($25 × 2,080). After federal taxes (about 22% at this income level), you'd take home roughly $40,600 per year. That's about $3,383 per month or $1,562 per biweekly paycheck before state tax. Try the calculator above with your own numbers to see your result.</p>
+      <p>At &#36;52,000 gross per year, estimated 2026 federal income tax is &#36;4,060, leaving &#36;47,940 before state taxes and payroll deductions. That is about &#36;3,995 per month or &#36;1,843.85 every two weeks after federal income tax only.</p>
 
       <h3>When This Calculator Is Useful</h3>
       <p>Use it when comparing a new job offer (hourly vs salary), planning a budget, negotiating a raise, or figuring out how much you need to earn to hit a target income. It's also handy for freelancers who bill by the hour and want to know their equivalent annual earnings.</p>
@@ -305,6 +296,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=federal-2026"></script>
 </body>
 </html>

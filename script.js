@@ -9,17 +9,12 @@
   const HOURS_PER_WEEK = 40;
   const WEEKS_PER_YEAR = 52;
 
-  // Simplified tax rates (approximate federal + typical state avg, US)
-  function getTaxRate(annualGross) {
-    if (annualGross <= 11000) return 0.10;
-    if (annualGross <= 44725) return 0.12;
-    if (annualGross <= 95375) return 0.22;
-    if (annualGross <= 182100) return 0.24;
-    if (annualGross <= 231250) return 0.32;
-    if (annualGross <= 578125) return 0.35;
-    return 0.37;
-  }
-
+  // IRS Rev. Proc. 2025-32: 2026 single-filer taxable-income brackets.
+  const STANDARD_DEDUCTION = 16100;
+  const BRACKETS = [
+    [12400, .10], [50400, .12], [105700, .22], [201775, .24],
+    [256225, .32], [640600, .35], [Infinity, .37]
+  ];
   function formatCurrency(num, symbol) {
     if (symbol) {
       if (num === null || num === undefined || isNaN(num)) return '—';
@@ -43,8 +38,15 @@
   }
 
   function estimateTax(grossAnnual) {
-    const rate = getTaxRate(grossAnnual);
-    return grossAnnual * rate;
+    const taxable = Math.max(0, grossAnnual - STANDARD_DEDUCTION);
+    let lower = 0;
+    let tax = 0;
+    for (const [upper, rate] of BRACKETS) {
+      tax += Math.max(0, Math.min(taxable, upper) - lower) * rate;
+      if (taxable <= upper) break;
+      lower = upper;
+    }
+    return tax;
   }
 
   function initCalculator(container) {
@@ -68,31 +70,23 @@
     }
 
     let isUpdating = false;
-    let lastEdited = 'hourly';
 
     function update(source) {
       if (isUpdating) return;
-      if (source) lastEdited = source;
       isUpdating = true;
 
-      let hourly = parseFloat(hourlyInput?.value) || 0;
-      let yearly = parseFloat(yearlyInput?.value) || 0;
-
-      if (type === 'hourly-to-salary' && hourly > 0) {
+      let hourly = Math.max(0, Number(hourlyInput?.value) || 0);
+      let yearly = Math.max(0, Number(yearlyInput?.value) || 0);
+      if (!Number.isFinite(hourly)) hourly = 0;
+      if (!Number.isFinite(yearly)) yearly = 0;
+      if (type === 'hourly-to-salary' || (type === 'main' && (source === 'hourly' || (!source && hourly > 0)))) {
         yearly = calculateYearlyFromHourly(hourly);
-      } else if (type === 'salary-to-hourly' && yearly > 0) {
+        if (yearlyInput) yearlyInput.value = hourly ? Math.round(yearly) : '';
+      } else {
         hourly = calculateHourlyFromYearly(yearly);
-      } else if (type === 'main') {
-        if (lastEdited === 'hourly' && hourly > 0) {
-          yearly = calculateYearlyFromHourly(hourly);
-          yearlyInput.value = Math.round(yearly);
-        } else if (yearly > 0) {
-          hourly = calculateHourlyFromYearly(yearly);
-          hourlyInput.value = hourly.toFixed(2);
-        }
+        if (hourlyInput) hourlyInput.value = yearly ? hourly.toFixed(2) : '';
       }
-
-      const grossAnnual = yearly || (hourly > 0 ? calculateYearlyFromHourly(hourly) : 0);
+      const grossAnnual = Number.isFinite(yearly) ? yearly : 0;
       const noTax = container.dataset.noTax === 'true';
       const taxAmount = noTax ? 0 : estimateTax(grossAnnual);
       const netAnnual = grossAnnual - taxAmount;
@@ -101,7 +95,7 @@
 
       if (outGrossYearly) outGrossYearly.textContent = fmt(grossAnnual);
       if (outGrossHourly) outGrossHourly.textContent = fmt(hourly);
-      if (outMonthlyGross && grossAnnual > 0) outMonthlyGross.textContent = fmt(grossAnnual / 12);
+      if (outMonthlyGross) outMonthlyGross.textContent = fmt(grossAnnual / 12);
       if (outTax) outTax.textContent = fmt(taxAmount);
       if (outNet) outNet.textContent = fmt(netAnnual);
 
