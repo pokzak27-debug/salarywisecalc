@@ -1,22 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8M6Q89EPR"></script>
-  <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-Y8M6Q89EPR');
-  </script>
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-W67HQBMS');</script>
-  <!-- End Google Tag Manager -->
   <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
   <link rel="shortcut icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.svg">
@@ -76,13 +60,9 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I convert hourly to yearly salary?","acceptedAnswer":{"@type":"Answer","text":"Multiply your hourly rate by 2,080 (40 hours × 52 weeks). Example: $30/hr × 2,080 = $62,400 per year."}},{"@type":"Question","name":"How do I convert yearly salary to hourly?","acceptedAnswer":{"@type":"Answer","text":"Divide your annual salary by 2,080. Example: $60,000 ÷ 2,080 ≈ $28.85 per hour."}},{"@type":"Question","name":"Is the tax estimate accurate?","acceptedAnswer":{"@type":"Answer","text":"It's a rough federal estimate. State tax, deductions, and credits will change your real take-home. Consult a tax pro for precise numbers."}},{"@type":"Question","name":"What if I work part-time or overtime?","acceptedAnswer":{"@type":"Answer","text":"Adjust the hours. For 30 hrs/week, multiply hourly by 1,560. For overtime, add 1.5× your rate for hours over 40."}},{"@type":"Question","name":"Does this work for contract or freelance pay?","acceptedAnswer":{"@type":"Answer","text":"Yes. Enter your billable hourly rate to see equivalent annual income. Remember to account for taxes and expenses as self-employed."}}]}
   </script>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7502486843743422" crossorigin="anonymous"></script>
 </head>
 <body>
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W67HQBMS"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
     <div class="header-inner">
       <a href="index.html" class="site-logo">SalaryWiseCalc</a>
@@ -95,14 +75,10 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <div class="hero-calculator" data-calculator="main">
       <h1>Salary Calculator</h1>
       <p class="hero-subtitle">Convert hourly wage to yearly salary and back.</p>
-    <div class="ad-slot ad-slot-below-h1">
-      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
-      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </div>
       <div class="form-row">
         <div class="form-group">
           <label for="hourly">Hourly rate ($)</label>
@@ -114,11 +90,14 @@
         </div>
       </div>
 
-    <div class="ad-slot ad-slot-in-calculator">
-      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
-      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </div>
       <p class="hero-subtitle">2026 U.S. federal income tax only (single filer, standard deduction). Excludes state and local tax, Social Security, Medicare and other payroll deductions.</p>
+        <fieldset class="work-schedule">
+          <legend>Work schedule</legend>
+          <label for="weekly-hours">Hours per week</label>
+          <input id="weekly-hours" type="number" min="1" max="168" step="any" value="40" data-input="weekly-hours">
+          <label for="weeks-worked">Weeks worked per year</label>
+          <input id="weeks-worked" type="number" min="1" max="52" step="any" value="52" data-input="weeks-worked">
+        </fieldset>
       <div class="results-box">
         <div class="result-item">
           <span class="label">Gross annual</span>
@@ -126,7 +105,7 @@
         </div>
         <div class="result-item">
           <span class="label">Gross hourly</span>
-          <span class="value" data-output="gross-hourly">$0</span>
+          <span class="value" data-output="gross-hourly">$0.00</span>
         </div>
         <div class="result-item">
           <span class="label">Est. federal income tax</span>
@@ -138,7 +117,7 @@
         </div>
       </div>
       <div class="related-calculations">
-        <h3>Related Calculations</h3>
+        <h2>Related Calculations</h2>
         <ul>
           <li><a href="hourly-to-salary.html">Hourly to Salary</a></li>
           <li><a href="salary-to-hourly.html">Salary to Hourly</a></li>
@@ -263,12 +242,8 @@
         <li><a href="sitemap.html">HTML Sitemap</a> — All pages on this site</li>
       </ul>
 
-      <p class="disclaimer">This calculator provides an estimate only and is not tax or financial advice. Last updated: March 2025.</p>
+      <p class="disclaimer">This calculator provides an estimate only and is not tax or financial advice. Federal estimate for 2026, single filer with the standard deduction. State and local tax and payroll deductions are excluded.</p>
     </section>
-    <div class="ad-slot ad-slot-end">
-      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
-      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </div>
   </main>
 
   <footer class="site-footer">
@@ -296,6 +271,7 @@
     </div>
   </footer>
 
-  <script src="script.js?v=federal-2026"></script>
+  <script src="script.js?v=2026-12" defer></script>
+  <script src="home-analytics.js" defer></script>
 </body>
 </html>

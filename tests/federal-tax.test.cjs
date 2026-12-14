@@ -48,3 +48,11 @@ test('gross-only calculators do not apply federal tax',()=>{
   const x=start('main',{hourly:25},{noTax:'true'});
   assert.equal(x.amt('gross-yearly'),52000);assert.equal(x.amt('tax-estimate'),0);
 });
+
+test('hourly results preserve cents when converting in both directions', () => {
+  const calculator = start('main', {hourly: 25.50});
+  assert.equal(calculator.amt('gross-yearly'), 53040);
+  assert.equal(calculator.amt('gross-hourly'), 25.50);
+  calculator.set('yearly', 54912);
+  assert.equal(calculator.amt('gross-hourly'), 26.40);
+});

@@ -2,6 +2,7 @@
 """Generate 10 gap-filling SEO pages for topical coverage."""
 
 from pathlib import Path
+from federal_tax import annual_after_federal_tax as net
 
 PROJECT = Path(__file__).parent.parent
 
@@ -31,18 +32,6 @@ GA4_GTAG = """  <!-- Google tag (gtag.js) -->
   gtag('config', 'G-Y8M6Q89EPR');
   </script>
 """
-
-def tax_rate(annual):
-    if annual <= 11000: return 0.10
-    if annual <= 44725: return 0.12
-    if annual <= 95375: return 0.22
-    if annual <= 182100: return 0.24
-    if annual <= 231250: return 0.32
-    if annual <= 578125: return 0.35
-    return 0.37
-
-def net(annual):
-    return int(annual * (1 - tax_rate(annual)))
 
 def page_year_monthly(amount):
     slug = f"{amount}-a-year-is-how-much-a-month.html"
@@ -101,8 +90,8 @@ def page_year_monthly(amount):
         <h3>Results</h3>
         <div class="result-item"><span class="label">Gross annual</span><span class="value" data-output="gross-yearly">${amount:,}</span></div>
         <div class="result-item highlight"><span class="label">Monthly (gross)</span><span class="value" data-output="monthly-gross">${mo:,}</span></div>
-        <div class="result-item"><span class="label">Est. tax (approx.)</span><span class="value" data-output="tax-estimate">$0</span></div>
-        <div class="result-item"><span class="label">Net annual (approx.)</span><span class="value" data-output="net-yearly">$0</span></div>
+        <div class="result-item"><span class="label">Federal income tax (estimate)</span><span class="value" data-output="tax-estimate">$0</span></div>
+        <div class="result-item"><span class="label">Annual pay after federal income tax</span><span class="value" data-output="net-yearly">$0</span></div>
       </div>
       <div class="related-calculations"><h3>Related Calculations</h3><ul>
         <li><a href="index.html">Salary Calculator</a></li>
@@ -126,7 +115,7 @@ def page_year_monthly(amount):
         <li><a href="salary-budgeting-guide.html">Budgeting guide</a></li>
         <li><a href="index.html">Salary Calculator</a></li>
       </ul></div>
-      <p class="disclaimer">Estimate only. Not tax advice. Last updated: March 2025.</p>
+      <p class="disclaimer">Estimate only. Not tax advice. Federal estimate for 2026, single filer with the standard deduction. State and local tax and payroll deductions are excluded.</p>
     </section>
     <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
   </main>
@@ -194,8 +183,8 @@ def build_year_monthly(amount):
         <h3>Results</h3>
         <div class="result-item"><span class="label">Gross annual</span><span class="value" data-output="gross-yearly">${amount:,}</span></div>
         <div class="result-item highlight"><span class="label">Monthly (gross)</span><span class="value" data-output="monthly-gross">${mo:,}</span></div>
-        <div class="result-item"><span class="label">Est. tax (approx.)</span><span class="value" data-output="tax-estimate">$0</span></div>
-        <div class="result-item"><span class="label">Net annual (approx.)</span><span class="value" data-output="net-yearly">$0</span></div>
+        <div class="result-item"><span class="label">Federal income tax (estimate)</span><span class="value" data-output="tax-estimate">$0</span></div>
+        <div class="result-item"><span class="label">Annual pay after federal income tax</span><span class="value" data-output="net-yearly">$0</span></div>
       </div>
       <div class="related-calculations"><h3>Related Calculations</h3><ul>
         <li><a href="index.html">Salary Calculator</a></li>
@@ -220,7 +209,7 @@ def build_year_monthly(amount):
         <li><a href="salary-budgeting-guide.html">Budgeting guide</a></li>
         <li><a href="index.html">Salary Calculator</a></li>
       </ul></div>
-      <p class="disclaimer">Estimate only. Not tax advice. March 2025.</p>
+      <p class="disclaimer">2026 U.S. federal estimate for a single filer using the standard deduction. Payroll, state and local taxes are excluded.</p>
     </section>
     <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
   </main>
@@ -273,8 +262,8 @@ def build_20_an_hour_after_tax():
       <div class="results-section">
         <h3>Results</h3>
         <div class="result-item"><span class="label">Gross annual</span><span class="value" data-output="gross-yearly">${gross:,}</span></div>
-        <div class="result-item"><span class="label">Est. tax (approx.)</span><span class="value" data-output="tax-estimate">$0</span></div>
-        <div class="result-item highlight"><span class="label">Net annual (approx.)</span><span class="value" data-output="net-yearly">$0</span></div>
+        <div class="result-item"><span class="label">Federal income tax (estimate)</span><span class="value" data-output="tax-estimate">$0</span></div>
+        <div class="result-item highlight"><span class="label">Annual pay after federal income tax</span><span class="value" data-output="net-yearly">$0</span></div>
       </div>
       <div class="related-calculations"><h3>Related Calculations</h3><ul>
         <li><a href="25-an-hour-after-tax.html">$25/hr after tax</a></li>
@@ -300,7 +289,7 @@ def build_20_an_hour_after_tax():
         <li><a href="salary-budgeting-guide.html">Budgeting guide</a></li>
         <li><a href="index.html">Salary Calculator</a></li>
       </ul></div>
-      <p class="disclaimer">Estimate only. Not tax advice. March 2025.</p>
+      <p class="disclaimer">2026 U.S. federal estimate for a single filer using the standard deduction. Payroll, state and local taxes are excluded.</p>
     </section>
     <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
   </main>
@@ -361,8 +350,8 @@ def build_50000_salary_after_tax():
       <div class="results-section">
         <h3>Results</h3>
         <div class="result-item"><span class="label">Gross annual</span><span class="value" data-output="gross-yearly">$50,000</span></div>
-        <div class="result-item"><span class="label">Est. tax (approx.)</span><span class="value" data-output="tax-estimate">$0</span></div>
-        <div class="result-item highlight"><span class="label">Net annual (approx.)</span><span class="value" data-output="net-yearly">$0</span></div>
+        <div class="result-item"><span class="label">Federal income tax (estimate)</span><span class="value" data-output="tax-estimate">$0</span></div>
+        <div class="result-item highlight"><span class="label">Annual pay after federal income tax</span><span class="value" data-output="net-yearly">$0</span></div>
       </div>
       <div class="related-calculations"><h3>Related Calculations</h3><ul>
         <li><a href="55000-salary-after-tax.html">$55k after tax</a></li>
@@ -384,7 +373,7 @@ def build_50000_salary_after_tax():
         <li><a href="salary-budgeting-guide.html">Budgeting guide</a></li>
         <li><a href="index.html">Salary Calculator</a></li>
       </ul></div>
-      <p class="disclaimer">Estimate only. Not tax advice. March 2025.</p>
+      <p class="disclaimer">2026 U.S. federal estimate for a single filer using the standard deduction. Payroll, state and local taxes are excluded.</p>
     </section>
     <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
   </main>
