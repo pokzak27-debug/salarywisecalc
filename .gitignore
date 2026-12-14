@@ -6,3 +6,5 @@ _bmad/
 
 # OS
 .DS_Store
+
+/dist/

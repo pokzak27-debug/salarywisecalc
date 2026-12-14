@@ -65,7 +65,8 @@ body {
 
 .nav-links {
   display: flex;
-  gap: 1.5rem;
+  flex-wrap: wrap;
+  column-gap: 1.5rem;
 }
 
 .nav-links a {
@@ -171,7 +172,8 @@ main {
 }
 
 .form-group input::placeholder {
-  color: #94a3b8;
+  opacity: 1;
+  color: var(--color-text-muted);
 }
 
 .form-row {
@@ -354,7 +356,7 @@ main {
   border-top: 1px solid var(--color-border);
 }
 
-.related-calculations h3 {
+.related-calculations :is(h2, h3) {
   margin: 0 0 0.5rem;
   font-size: 0.8rem;
   font-weight: 600;
@@ -572,4 +574,31 @@ textarea:focus-visible,
 
 .work-schedule input {
   width: 100%;
+}
+
+
+.skip-link {
+  position: fixed;
+  z-index: 110;
+  top: .5rem;
+  left: .5rem;
+  padding: .65rem .85rem;
+  border-radius: var(--radius-sm);
+  color: var(--color-surface);
+  background: var(--color-text);
+  transform: translateY(calc(-100% - .5rem));
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+#main-content {
+  scroll-margin-top: 7rem;
+}
+
+
+.page-content li > a {
+  display: inline-block;
+  min-height: 1.5rem;
 }
