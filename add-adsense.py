@@ -6,9 +6,9 @@ import re
 
 # Replace with your AdSense publisher ID and ad slot IDs after approval
 ADSENSE_CLIENT = "ca-pub-7502486843743422"
-AD_SLOT_TOP = "1111111111"
-AD_SLOT_MID = "2222222222"
-AD_SLOT_FOOTER = "3333333333"
+AD_SLOT_TOP = "2618444841"
+AD_SLOT_MID = "1740623231"
+AD_SLOT_FOOTER = "9726924467"
 
 HEAD_SCRIPT = f'''  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>
 '''
