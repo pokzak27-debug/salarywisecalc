@@ -139,7 +139,7 @@ def build_hourly_after_tax_country(specs, rate, unit, country_key):
         <input type="number" id="hourly" data-input="hourly" inputmode="decimal" value="{rate}" min="0" step="10">
       </div>
       <div class="ad-slot ad-slot-in-calculator">
-        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1740623231" data-ad-format="auto" data-full-width-responsive="true"></ins>
         <script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script>
       </div>
       <div class="results-section">

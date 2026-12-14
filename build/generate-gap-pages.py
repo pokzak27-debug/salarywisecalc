@@ -76,7 +76,7 @@ def page_year_monthly(amount):
       <h1>${amount:,} a Year is How Much a Month?</h1>
       <p>A ${amount:,} annual salary equals <strong>${mo:,}</strong> per month gross. Use the calculator below to try different salaries or see estimated take-home.</p>
     </div>
-    <div class="ad-slot ad-slot-below-h1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+    <div class="ad-slot ad-slot-below-h1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2618444841" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
     <div class="salary-highlight"><span class="amount">${mo:,}</span> per month gross</div>
     <div class="calculator-card" data-calculator="salary-to-hourly">
       <h2>Try a Different Salary</h2>
@@ -85,7 +85,7 @@ def page_year_monthly(amount):
         <label for="yearly">Annual salary ($)</label>
         <input type="number" id="yearly" data-input="yearly" inputmode="numeric" value="{amount}" min="0" step="1000">
       </div>
-      <div class="ad-slot ad-slot-in-calculator"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2222222222" data-ad-format="auto"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+      <div class="ad-slot ad-slot-in-calculator"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1740623231" data-ad-format="auto"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
       <div class="results-section">
         <h3>Results</h3>
         <div class="result-item"><span class="label">Gross annual</span><span class="value" data-output="gross-yearly">${amount:,}</span></div>
@@ -117,7 +117,7 @@ def page_year_monthly(amount):
       </ul></div>
       <p class="disclaimer">Estimate only. Not tax advice. Federal estimate for 2026, single filer with the standard deduction. State and local tax and payroll deductions are excluded.</p>
     </section>
-    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="9726924467"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
   </main>
   <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Calculator</a><a href="hourly-to-salary.html">Hourly → Salary</a><a href="salary-to-hourly.html">Salary → Hourly</a><a href="salary-guides.html">Guides</a><a href="sitemap.html">Sitemap</a></div><div class="footer-links footer-legal"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a></div><p class="copyright">© SalaryWiseCalc.</p></div></footer>
   <script src="script.js"></script>
@@ -172,13 +172,13 @@ def build_year_monthly(amount):
   </header>
   <main>
     <div class="page-intro"><h1>${amount:,} a Year is How Much a Month?</h1><p>A ${amount:,} annual salary equals <strong>${mo:,}</strong> per month gross. Use the calculator below.</p></div>
-    <div class="ad-slot ad-slot-below-h1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+    <div class="ad-slot ad-slot-below-h1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2618444841" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
     <div class="salary-highlight"><span class="amount">${mo:,}</span> per month gross</div>
     <div class="calculator-card" data-calculator="salary-to-hourly">
       <h2>Try a Different Salary</h2>
       <p class="subtitle">Enter any annual salary to see monthly pay and take-home.</p>
       <div class="form-group"><label for="yearly">Annual salary ($)</label><input type="number" id="yearly" data-input="yearly" inputmode="numeric" value="{amount}" min="0" step="1000"></div>
-      <div class="ad-slot ad-slot-in-calculator"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2222222222"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+      <div class="ad-slot ad-slot-in-calculator"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1740623231"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
       <div class="results-section">
         <h3>Results</h3>
         <div class="result-item"><span class="label">Gross annual</span><span class="value" data-output="gross-yearly">${amount:,}</span></div>
@@ -211,7 +211,7 @@ def build_year_monthly(amount):
       </ul></div>
       <p class="disclaimer">2026 U.S. federal estimate for a single filer using the standard deduction. Payroll, state and local taxes are excluded.</p>
     </section>
-    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="9726924467"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
   </main>
   <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Calculator</a><a href="hourly-to-salary.html">Hourly → Salary</a><a href="salary-to-hourly.html">Salary → Hourly</a><a href="salary-guides.html">Guides</a><a href="sitemap.html">Sitemap</a></div><div class="footer-links footer-legal"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a></div><p class="copyright">© SalaryWiseCalc.</p></div></footer>
   <script src="script.js"></script>
@@ -252,13 +252,13 @@ def build_20_an_hour_after_tax():
       <h1>$20 an Hour After Tax</h1>
       <p>At $20/hour full-time (40 hrs/week), you earn ${gross:,} gross and roughly <strong>${n:,}</strong> after federal taxes. Your actual take-home depends on state tax and deductions.</p>
     </div>
-    <div class="ad-slot ad-slot-below-h1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+    <div class="ad-slot ad-slot-below-h1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2618444841" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
     <div class="salary-highlight"><span class="amount">~${n:,}</span> after tax per year (federal estimate, 40 hrs/week)</div>
     <div class="calculator-card" data-calculator="hourly-to-salary">
       <h2>Try a Different Rate</h2>
       <p class="subtitle">Enter any hourly wage to see the after-tax estimate. Assumes 40 hrs/week.</p>
       <div class="form-group"><label for="hourly">Hourly rate ($)</label><input type="number" id="hourly" data-input="hourly" inputmode="decimal" value="20" min="0" step="0.01"></div>
-      <div class="ad-slot ad-slot-in-calculator"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2222222222"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+      <div class="ad-slot ad-slot-in-calculator"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1740623231"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
       <div class="results-section">
         <h3>Results</h3>
         <div class="result-item"><span class="label">Gross annual</span><span class="value" data-output="gross-yearly">${gross:,}</span></div>
@@ -291,7 +291,7 @@ def build_20_an_hour_after_tax():
       </ul></div>
       <p class="disclaimer">2026 U.S. federal estimate for a single filer using the standard deduction. Payroll, state and local taxes are excluded.</p>
     </section>
-    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="9726924467"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
   </main>
   <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Calculator</a><a href="hourly-to-salary.html">Hourly → Salary</a><a href="salary-to-hourly.html">Salary → Hourly</a><a href="salary-guides.html">Guides</a><a href="sitemap.html">Sitemap</a></div><div class="footer-links footer-legal"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a></div><p class="copyright">© SalaryWiseCalc.</p></div></footer>
   <script src="script.js"></script>
@@ -340,13 +340,13 @@ def build_50000_salary_after_tax():
   </header>
   <main>
     <div class="page-intro"><h1>$50,000 Salary After Tax</h1><p>A $50,000 gross salary leaves roughly <strong>${n:,}</strong> after federal taxes. Your actual take-home depends on state tax and deductions.</p></div>
-    <div class="ad-slot ad-slot-below-h1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1111111111"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+    <div class="ad-slot ad-slot-below-h1"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2618444841"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
     <div class="salary-highlight"><span class="amount">~${n:,}</span> after tax per year (federal estimate)</div>
     <div class="calculator-card" data-calculator="salary-to-hourly">
       <h2>Try a Different Salary</h2>
       <p class="subtitle">Enter any annual salary to see the after-tax estimate.</p>
       <div class="form-group"><label for="yearly">Annual salary ($)</label><input type="number" id="yearly" data-input="yearly" inputmode="numeric" value="50000" min="0" step="1000"></div>
-      <div class="ad-slot ad-slot-in-calculator"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2222222222"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+      <div class="ad-slot ad-slot-in-calculator"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1740623231"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
       <div class="results-section">
         <h3>Results</h3>
         <div class="result-item"><span class="label">Gross annual</span><span class="value" data-output="gross-yearly">$50,000</span></div>
@@ -375,7 +375,7 @@ def build_50000_salary_after_tax():
       </ul></div>
       <p class="disclaimer">2026 U.S. federal estimate for a single filer using the standard deduction. Payroll, state and local taxes are excluded.</p>
     </section>
-    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="9726924467"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
   </main>
   <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Calculator</a><a href="hourly-to-salary.html">Hourly → Salary</a><a href="salary-to-hourly.html">Salary → Hourly</a><a href="salary-guides.html">Guides</a><a href="sitemap.html">Sitemap</a></div><div class="footer-links footer-legal"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a></div><p class="copyright">© SalaryWiseCalc.</p></div></footer>
   <script src="script.js"></script>
@@ -438,7 +438,7 @@ def build_salary_budgeting_guide():
       </ul></div>
       <p class="disclaimer">For educational purposes. Not financial advice. March 2025.</p>
     </section>
-    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="9726924467"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
   </main>
   <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Calculator</a><a href="hourly-to-salary.html">Hourly → Salary</a><a href="salary-to-hourly.html">Salary → Hourly</a><a href="salary-guides.html">Guides</a><a href="sitemap.html">Sitemap</a></div><div class="footer-links footer-legal"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a></div><p class="copyright">© SalaryWiseCalc.</p></div></footer>
   <script src="script.js"></script>
@@ -500,7 +500,7 @@ def build_cost_of_living_guide():
       </ul></div>
       <p class="disclaimer">For educational purposes. Not financial advice. March 2025.</p>
     </section>
-    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="9726924467"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
   </main>
   <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Calculator</a><a href="hourly-to-salary.html">Hourly → Salary</a><a href="salary-to-hourly.html">Salary → Hourly</a><a href="salary-guides.html">Guides</a><a href="sitemap.html">Sitemap</a></div><div class="footer-links footer-legal"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a></div><p class="copyright">© SalaryWiseCalc.</p></div></footer>
   <script src="script.js"></script>
@@ -569,7 +569,7 @@ def build_part_time_salary_calculator():
       </ul></div>
       <p class="disclaimer">Estimate only. March 2025.</p>
     </section>
-    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
+    <div class="ad-slot ad-slot-end"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="9726924467"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>
   </main>
   <footer class="site-footer"><div class="footer-inner"><div class="footer-links"><a href="index.html">Calculator</a><a href="hourly-to-salary.html">Hourly → Salary</a><a href="salary-to-hourly.html">Salary → Hourly</a><a href="salary-guides.html">Guides</a><a href="sitemap.html">Sitemap</a></div><div class="footer-links footer-legal"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy</a><a href="terms.html">Terms</a></div><p class="copyright">© SalaryWiseCalc.</p></div></footer>
   <script src="script.js"></script>

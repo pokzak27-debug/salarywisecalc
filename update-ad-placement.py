@@ -5,9 +5,9 @@ import os
 import re
 
 ADSENSE_CLIENT = "ca-pub-7502486843743422"
-AD_SLOT_BELOW_H1 = "1111111111"
-AD_SLOT_IN_CALC = "2222222222"
-AD_SLOT_END = "3333333333"
+AD_SLOT_BELOW_H1 = "2618444841"
+AD_SLOT_IN_CALC = "1740623231"
+AD_SLOT_END = "9726924467"
 
 AD_BLOCK = '''    <div class="ad-slot ad-slot-{pos}">
       <ins class="adsbygoogle" style="display:block" data-ad-client="{client}" data-ad-slot="{slot}" data-ad-format="auto" data-full-width-responsive="true"></ins>

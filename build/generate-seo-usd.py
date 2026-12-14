@@ -94,7 +94,7 @@ COMMON_HEAD = '''<!DOCTYPE html>
     </div>
 
     <div class="ad-slot ad-slot-below-h1">
-      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2618444841" data-ad-format="auto" data-full-width-responsive="true"></ins>
       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
     </div>
     <div class="salary-highlight">
@@ -110,7 +110,7 @@ COMMON_HEAD = '''<!DOCTYPE html>
       <p class="disclaimer">This calculator provides an estimate only and is not tax or financial advice. Federal estimate for 2026, single filer with the standard deduction. State and local tax and payroll deductions are excluded.</p>
     </section>
     <div class="ad-slot ad-slot-end">
-      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="9726924467" data-ad-format="auto" data-full-width-responsive="true"></ins>
       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
     </div>
   </main>
@@ -206,7 +206,7 @@ def build_hourly_yearly(rate):
         <input type="number" id="hourly" data-input="hourly" inputmode="decimal" value="{rate}" min="0" step="0.01">
       </div>
       <div class="ad-slot ad-slot-in-calculator">
-        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1740623231" data-ad-format="auto" data-full-width-responsive="true"></ins>
         <script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script>
       </div>
       <div class="results-section">
@@ -296,7 +296,7 @@ def build_salary_after_tax(amount):
         <input type="number" id="yearly" data-input="yearly" inputmode="numeric" value="{amount}" min="0" step="1000">
       </div>
       <div class="ad-slot ad-slot-in-calculator">
-        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1740623231" data-ad-format="auto" data-full-width-responsive="true"></ins>
         <script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script>
       </div>
       <div class="results-section">
@@ -379,7 +379,7 @@ def build_monthly_pay(rate):
         <input type="number" id="hourly" data-input="hourly" inputmode="decimal" value="{rate}" min="0" step="0.01">
       </div>
       <div class="ad-slot ad-slot-in-calculator">
-        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1740623231" data-ad-format="auto" data-full-width-responsive="true"></ins>
         <script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script>
       </div>
       <div class="results-section">
@@ -462,7 +462,7 @@ def build_biweekly_pay(rate):
         <input type="number" id="hourly" data-input="hourly" inputmode="decimal" value="{rate}" min="0" step="0.01">
       </div>
       <div class="ad-slot ad-slot-in-calculator">
-        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7502486843743422" data-ad-slot="1740623231" data-ad-format="auto" data-full-width-responsive="true"></ins>
         <script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script>
       </div>
       <div class="results-section">
